@@ -32,4 +32,4 @@
 The dataset contains restaurant information including ratings, cuisines, pricing, country, city, online delivery, and table booking details.
 
 ##  Dashboard Preview
-
+https://github.com/abhi11hapse-ship-it/Zomato_Tableau-Dashboard/blob/main/Zomato.png  
