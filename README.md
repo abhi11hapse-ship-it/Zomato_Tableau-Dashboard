@@ -1,13 +1,13 @@
-#. Zomato Restaurant Analysis Dashboard
+# Zomato Restaurant Analysis Dashboard
 
-##. Project Overview
+## Project Overview
 - This Tableau dashboard analyzes Zomato restaurant data to identify trends in ratings, cuisines, pricing, and online delivery services across different countries and cities.
 
-###. Tools Used
+### Tools Used
 -Tableau
 -Excel
 
-##. Key Insights
+## Key Insights
 -Restaurant ratings analysis
 -Country-wise restaurant distribution
 -Online delivery availability
@@ -15,7 +15,7 @@
 -Cuisine popularity
 -Price range trends
 
-##. KPIs
+## KPIs
 -Total Restaurants
 -Average Rating
 -Online Delivery %
@@ -28,8 +28,8 @@
 -Pie charts
 -Bar charts
 
-###. Dataset
+### Dataset
 The dataset contains restaurant information including ratings, cuisines, pricing, country, city, online delivery, and table booking details.
 
-##.   Dashboard Preview
+##  Dashboard Preview
 
